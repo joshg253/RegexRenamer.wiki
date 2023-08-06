@@ -18,7 +18,7 @@ Say you are taking screenshots of an application for a tutorial and the screensh
     img00015_sshot_thumbnail.png
     ...
 ```
-You want to rename the files to something that makes more sense, such as “`tutorial.012.png`” and “`tutorial_thumbnail.012.png`”. Using RegexRenamer you could apply the following regex:
+You want to rename the files to something that makes more sense, such as “`tutorial.012.png`” and “`tutorial_thumbnail.012.png`”. Using _RegexRenamer_ you could apply the following regex:
 
 Match pattern:    `^img00(\d+)_sshot(_thumbnail)?`
 
@@ -81,7 +81,7 @@ ChangeLog
 ## Resources
 * [SourceForge project page](http://sourceforge.net/projects/regexrenamer/)
 * [Bug Tracker](http://sourceforge.net/tracker/?group_id=177064&atid=879743)
-* [Discussion Forum](http://sourceforge.net/forum/forum.php?forum_id=611053)
+* [~~Discussion Forum~~](http://sourceforge.net/forum/forum.php?forum_id=611053)
 
 ## Help Contents
 * [The Interface](https://regexrenamer.sourceforge.net/help/interface.html)

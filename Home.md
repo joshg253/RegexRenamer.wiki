@@ -118,7 +118,7 @@ new in v1.3
 
 ## Resources
 * [SourceForge project page](http://sourceforge.net/projects/regexrenamer/)
-* [Bug Tracker](http://sourceforge.net/tracker/?group_id=177064&atid=879743)
+* [~~Bug Tracker~~](http://sourceforge.net/tracker/?group_id=177064&atid=879743)
 * [~~Discussion Forum~~](http://sourceforge.net/forum/forum.php?forum_id=611053)
 
 ## Help Contents

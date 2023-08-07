@@ -2,7 +2,7 @@ Using captures
 
 Converting logfile dates
 
-Say you have a webserver that produces access logs of all the hits on your site, with every day being a new file in the format: `accesslog.ddmmyyyy.txt`. Over time you have accumulated a large number of these files:
+Say you have a webserver that produces access logs of all the hits on your site, with every day being a new file in the format: `accesslog.`_`ddmmyyyy`_`.txt`. Over time you have accumulated a large number of these files:
 
 <p><textarea cols="50" rows="10" readonly="readonly">
 accesslog.17112006.txt
@@ -194,7 +194,7 @@ accesslog.31122006.txt
 
 Using captures we can easily rename these files to a year-month-day format, which will be sorted correctly.
 
-**Step 1**: In RegexRenamer, browse to the folder containing the files.
+**Step 1**: In _RegexRenamer_, browse to the folder containing the files.
 
 * The files will be displayed in the file list.
 
@@ -202,7 +202,7 @@ Using captures we can easily rename these files to a year-month-day format, whic
 
 CLICK TO ENLARGE
 
-**Step 2**: Type the following regex in the Match field: (\d\d)(\d\d)(\d\d\d\d) (match and capture two digits (day), two digits (month), and four digits (year)).
+**Step 2**: Type the following regex in the Match field: `(\d\d)(\d\d)(\d\d\d\d)` (match and capture two digits (day), two digits (month), and four digits (year)).
 
 * The files will be highlighted blue to indicate they match.
 * The numbers will be removed from the filename in the preview column (as currently we’re replacing them with nothing).
@@ -212,7 +212,7 @@ CLICK TO ENLARGE
 
 CLICK TO ENLARGE
 
-Step 3: Type the following replace pattern in the Replace field: `$3-$2-$1` (replace the numbers matched above with the contents of capture #3 (year), followed by a dash, followed by capture #2 (month), dash, and capture #1 (day)).
+**Step 3**: Type the following replace pattern in the Replace field: `$3-$2-$1` (replace the numbers matched above with the contents of capture #3 (year), followed by a dash, followed by capture #2 (month), dash, and capture #1 (day)).
 
 * The preview column will now contain the new filenames.
 
@@ -220,7 +220,7 @@ Step 3: Type the following replace pattern in the Replace field: `$3-$2-$1` (rep
 
 CLICK TO ENLARGE
 
-Step 4: Click the Rename button to apply the changes.
+**Step 4**: Click the Rename button to apply the changes.
 
 * The files are renamed and the regex fields are reset.
 

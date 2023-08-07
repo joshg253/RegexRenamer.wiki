@@ -127,7 +127,7 @@ Using the _Global_ modifier, _RegexRenamer_ can perform multiple replacements on
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/b4af0935-c522-4aa5-9e6e-e1f0b27b35f1)
 
-* Now the files don’t contain any special characters and can be easily linked to:
+Now the files don’t contain any special characters and can be easily linked to:
 
 <p><textarea cols="50" rows="10" readonly="readonly">
 DOC_14230987_-_EN__056.PDF

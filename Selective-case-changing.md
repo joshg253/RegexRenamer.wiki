@@ -1,6 +1,4 @@
-# Selective case changing
-
-## Forcing lowercase file extensions
+# Forcing lowercase file extensions
 
 Say you have a folder of input files that need to be batch processed through a program, but this program is picky about only accepting files with lowercase extensions. Due to being copied from various different operating systems, the files have varying extension case:
 

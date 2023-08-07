@@ -1,6 +1,4 @@
-Using captures
-
-Converting logfile dates
+# Converting logfile dates
 
 Say you have a webserver that produces access logs of all the hits on your site, with every day being a new file in the format: `accesslog.`_`ddmmyyyy`_`.txt`. Over time you have accumulated a large number of these files:
 

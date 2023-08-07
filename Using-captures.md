@@ -198,8 +198,6 @@ Using captures we can easily rename these files to a year-month-day format, whic
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/65b11ddf-e255-4047-b7dc-5229d84b0565)
 
-CLICK TO ENLARGE
-
 **Step 2**: Type the following regex in the Match field: `(\d\d)(\d\d)(\d\d\d\d)` (match and capture two digits (day), two digits (month), and four digits (year)).
 
 * The files will be highlighted blue to indicate they match.
@@ -208,23 +206,17 @@ CLICK TO ENLARGE
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/11aaa7bf-af9c-4185-a1fe-7a806e2d8035)
 
-CLICK TO ENLARGE
-
 **Step 3**: Type the following replace pattern in the Replace field: `$3-$2-$1` (replace the numbers matched above with the contents of capture #3 (year), followed by a dash, followed by capture #2 (month), dash, and capture #1 (day)).
 
 * The preview column will now contain the new filenames.
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/7bad5a32-e881-45b6-b016-3f89f46ce595)
 
-CLICK TO ENLARGE
-
 **Step 4**: Click the Rename button to apply the changes.
 
 * The files are renamed and the regex fields are reset.
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/24202fc9-abde-43fd-bd29-dcd962dd667f)
-
-CLICK TO ENLARGE
 
 Now when you view the files in Windows Explorer they are sorted correctly:
 <p><textarea cols="50" rows="10" readonly="readonly">

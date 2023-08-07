@@ -2,6 +2,7 @@
 
 When you have a large number of files (as in 10,000+) in a single folder, browsing to a specific filename is hard and Windows Explorer takes forever to load the file list and scroll through it. Say you have such a folder that contains hundreds of backup archives of user accounts:
 
+<p><textarea cols="50" rows="10" readonly="readonly">
 adams10.zip
 allen31.zip
 anderson46.zip
@@ -92,38 +93,44 @@ wilson34.zip
 wood54.zip
 wright77.zip
 young59.zip
+</textarea></p>
 
-Using the Rename to subfolders feature we can easily organise these files into a folder tree based on their first three letters, making them easier to browse.
+Using the _Rename to subfolders_ feature we can easily organize these files into a folder tree based on their first three letters, making them easier to browse.
 
 
+**Step 1**: In _RegexRenamer_, browse to the folder containing the files.
 
-Step 1: In RegexRenamer, browse to the folder containing the files.
+* The files will be displayed in the file list.
 
-The files will be displayed in the file list.
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/485e5d3f-1d13-4989-8d59-06237bd3f7e4)
 
-CLICK TO ENLARGE
-Step 2: Type the following regex in the Match field: ^(((.).).) (at the beginning of the filename (^), match three characters (...), capturing characters 1, 1-2, and 1-3 into three unnamed captures).
+**Step 2**: Type the following regex in the _Match_ field: `^(((.).).)` (at the beginning of the filename (`^`), match three characters (`...`), capturing characters 1, 1-2, and 1-3 into three unnamed captures).
 
-The files will be highlighted blue to indicate they match, and the first three characters will be replaced with nothing.
+* The files will be highlighted blue to indicate they match, and the first three characters will be replaced with nothing.
 
-CLICK TO ENLARGE
-Step 3: Type the following in the Replace field: $3\$2\$1\$0 (replace with capture #3 (char 1), a backslash, capture #2 (chars 1-2), backslash, capture #3 (chars 1-3), backslash, and the matched text to maintain the same filename.
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/1ef278da-f0e9-441d-b81c-2054ac616c7a)
 
-The preview column is updated, but highlighted red because the backslash character cannot appear in a filename.
+**Step 3**: Type the following in the Replace field: `$3\$2\$1\$0` (replace with capture #3 (char 1), a backslash, capture #2 (chars 1-2), backslash, capture #3 (chars 1-3), backslash, and the matched text to maintain the same filename.
 
-CLICK TO ENLARGE
-Step 4: Check Allow rename to subfolders in the Options menu.
+* The preview column is updated, but highlighted red because the backslash character cannot appear in a filename.
 
-Now the preview validation passes as it knows we want to use subfolders and the files change to blue.
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/7628a50b-8284-4dd1-9503-6d53ad906c24)
 
-CLICK TO ENLARGE
-Step 5: Click the Rename button to apply the changes.
+**Step 4**: Check _Allow rename to subfolders_ in the _Options_ menu.
 
-The subfolders are created, each file is moved & renamed, and the regex fields are reset.
+* Now the preview validation passes as it knows we want to use subfolders and the files change to blue.
 
-CLICK TO ENLARGE
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/1fbaf6b4-0741-47b2-8f44-640111ed60f3)
+
+**Step 5**: Click the _Rename_ button to apply the changes.
+
+* The subfolders are created, each file is moved & renamed, and the regex fields are reset.
+
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/45292f6f-fa91-4b40-91db-6cb44c6e9f11)
+
 Now we have a nice folder hierarchy that is easy to navigate:
 
+<p><textarea cols="50" rows="10" readonly="readonly">
 a\ad\ada\adams10.zip
 a\al\all\allen31.zip
 a\an\and\anderson46.zip
@@ -214,4 +221,4 @@ w\wi\wil\wilson34.zip
 w\wo\woo\wood54.zip
 w\wr\wri\wright77.zip
 y\yo\you\young59.zip
-
+</textarea></p>

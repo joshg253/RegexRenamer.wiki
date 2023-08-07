@@ -1,3 +1,5 @@
+# RegexRenamer
+
 v1.3.1
 
 ## What is RegexRenamer?

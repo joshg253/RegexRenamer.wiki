@@ -101,15 +101,11 @@ Using the _Global_ modifier, _RegexRenamer_ can perform multiple replacements on
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/84770ae4-081a-4de5-b38a-554440aae861)
 
-CLICK TO ENLARGE
-
 **Step 2**: Type the following regex in the _Match_ field: `[ #]` (match either a space or a # character).
 
 * The files will be highlighted blue to indicate they match, and the first match will be replaced with nothing.
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/9a7a9d1a-901a-4906-8177-110841ccb6d7)
-
-CLICK TO ENLARGE
 
 **Step 3**: Type a single underscore in the _Replace_ field: `_`.
 
@@ -117,25 +113,19 @@ CLICK TO ENLARGE
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/e3a6d749-c2ef-4bcd-b61f-35f80481a202)
 
-CLICK TO ENLARGE
-
 **Step 4**: Check the _/g_ checkbox to enable the global modifier.
 
 * Now all matches are replaced.
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/79c373b7-a85b-4689-bb63-5eb38d42a97f)
 
-CLICK TO ENLARGE
-
 **Step 5**: Click the Rename button to apply the changes.
 
-The files are renamed and the regex fields are reset.
+* The files are renamed and the regex fields are reset.
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/b4af0935-c522-4aa5-9e6e-e1f0b27b35f1)
 
-CLICK TO ENLARGE
-
-Now the files don’t contain any special characters and can be easily linked to:
+* Now the files don’t contain any special characters and can be easily linked to:
 
 DOC_14230987_-_EN__056.PDF
 DOC_14230987_-_EN__057.PDF

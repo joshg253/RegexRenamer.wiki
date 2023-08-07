@@ -1,6 +1,4 @@
-# The global modifier
-
-## Changing special characters to underscores
+# Changing special characters to underscores
 
 Let's say you have a stack of documents that you need to upload to a webserver but the filenames contain spaces and other characters that make it difficult to link to (eg, `a%20file%20with%20spaces.pdf`):
 

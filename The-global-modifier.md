@@ -2,6 +2,7 @@
 
 Let's say you have a stack of documents that you need to upload to a webserver but the filenames contain spaces and other characters that make it difficult to link to (eg, `a%20file%20with%20spaces.pdf`):
 
+<p><textarea cols="50" rows="10" readonly="readonly">
 DOC 14230987 - EN #056.PDF
 DOC 14230987 - EN #057.PDF
 DOC 14230987 - EN #058.PDF
@@ -92,6 +93,7 @@ DOC 14231240 - EN #064.PDF
 DOC 14231240 - EN #065.PDF
 DOC 14231240 - EN #066.PDF
 DOC 14231240 - EN #067.PDF
+</textarea></p>
 
 Using the _Global_ modifier, _RegexRenamer_ can perform multiple replacements on each file. In this case, we want to replace each space or # character with an underscore.
 
@@ -127,6 +129,7 @@ Using the _Global_ modifier, _RegexRenamer_ can perform multiple replacements on
 
 * Now the files don’t contain any special characters and can be easily linked to:
 
+<p><textarea cols="50" rows="10" readonly="readonly">
 DOC_14230987_-_EN__056.PDF
 DOC_14230987_-_EN__057.PDF
 DOC_14230987_-_EN__058.PDF
@@ -217,7 +220,7 @@ DOC_14231240_-_EN__064.PDF
 DOC_14231240_-_EN__065.PDF
 DOC_14231240_-_EN__066.PDF
 DOC_14231240_-_EN__067.PDF
-
+</textarea></p>
 
 
 **Note:** If you wanted to group consecutive characters together and replace them with a single underscore, simply add a `+` at the end of the _Match_ pattern (which means match the previous element one or more times, as many as possible).

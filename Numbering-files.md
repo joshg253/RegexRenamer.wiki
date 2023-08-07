@@ -133,7 +133,7 @@ Using _RegexRenamer_ we can easily change these into something more descriptive 
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/034dee40-3baf-4084-af8f-bfe405eaf855)
 
-The filenames now make a lot more sense and are numbered correctly:
+* The filenames now make a lot more sense and are numbered correctly:
 
 <p><textarea cols="50" rows="10" readonly="readonly">
 David's 10th Birthday 001.jpg

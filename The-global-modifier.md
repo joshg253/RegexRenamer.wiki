@@ -121,7 +121,7 @@ Using the _Global_ modifier, _RegexRenamer_ can perform multiple replacements on
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/79c373b7-a85b-4689-bb63-5eb38d42a97f)
 
-**Step 5**: Click the Rename button to apply the changes.
+**Step 5**: Click the _Rename_ button to apply the changes.
 
 * The files are renamed and the regex fields are reset.
 

@@ -110,26 +110,29 @@ Using _RegexRenamer_ we can easily change these into something more descriptive 
 
 ![image](https://github.com/joshg253/RegexRenamer/assets/297115/abdddc00-586f-413f-b0fd-8e03d42b518c)
 
-Step 3: Type the following pattern in the Match field: .* (match everything).
+**Step 3**: Type the following pattern in the _Match_ field: `.*` (match everything).
 
-The files will be highlighted blue to indicate they match, but the preview column will remain unchanged (as currently we’re replacing everything with nothing, which means the file wont be renamed).
+* The files will be highlighted blue to indicate they match, but the preview column will remain unchanged (as currently we’re replacing everything with nothing, which means the file won't be renamed).
 
-CLICK TO ENLARGE
-Step 4: Type the following text in the Replace field: David's 10th Birthday $# (where $# means “insert number sequence here”).
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/6ff82117-b22a-4656-955c-becaa55efba7)
 
-The preview column will now contain the new filenames with the default numbering settings.
-Note the order is still the same as the original filenames.
+**Step 4**: Type the following text in the _Replace_ field: `David's 10th Birthday $#` (where `$#` means "insert number sequence here").
 
-CLICK TO ENLARGE
-Step 5: If you want you can configure the number sequence using the Numbering menu. We’ll just use the defaults (start at 1, pad to 3 digits, increment by 1, don’t ever reset the sequence).
+* The preview column will now contain the new filenames with the default numbering settings.
+* Note the order is still the same as the original filenames.
 
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/d20cfca6-fdf5-4eac-b273-ee210d7f2fd2)
 
-CLICK TO ENLARGE
-Step 6: Click the Rename button to apply the changes.
+**Step 5**: If you want you can configure the number sequence using the _Numbering_ menu. We’ll just use the defaults (start at 1, pad to 3 digits, increment by 1, don't ever reset the sequence).
 
-The files are renamed and the regex fields are reset.
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/e9943c29-f39b-40f1-9f66-b1329999b2eb)
 
-CLICK TO ENLARGE
+**Step 6**: Click the _Rename_ button to apply the changes.
+
+* The files are renamed and the regex fields are reset.
+
+![image](https://github.com/joshg253/RegexRenamer/assets/297115/034dee40-3baf-4084-af8f-bfe405eaf855)
+
 The filenames now make a lot more sense and are numbered correctly:
 
 <p><textarea cols="50" rows="10" readonly="readonly">
